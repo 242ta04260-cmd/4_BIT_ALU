@@ -1,0 +1,14 @@
+==============================================
+             4-BIT ALU TESTBENCH
+==============================================
+A=0011  B=0010  SEL=000  RESULT=0101  CARRY=0  ZERO=0
+A=0110  B=0011  SEL=001  RESULT=0011  CARRY=0  ZERO=0
+A=1100  B=1010  SEL=010  RESULT=1000  CARRY=0  ZERO=0
+A=1100  B=1010  SEL=011  RESULT=1110  CARRY=0  ZERO=0
+A=1100  B=1010  SEL=100  RESULT=0110  CARRY=0  ZERO=0
+A=1010  B=0000  SEL=101  RESULT=0101  CARRY=0  ZERO=0
+A=1011  B=0000  SEL=110  RESULT=0110  CARRY=1  ZERO=0
+A=1011  B=0000  SEL=111  RESULT=0101  CARRY=1  ZERO=0
+==============================================
+             SIMULATION COMPLETE
+==============================================
